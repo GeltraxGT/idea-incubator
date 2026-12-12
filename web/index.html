@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Idea Incubator — hatched prototypes</title>
+<meta name="description" content="A growing gallery of crazy micro-projects, invented and prototyped one per run. Programmatic generation — template-bounded prototypes, real smoke tests.">
+<link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+<header class="site-header">
+  <p class="eyebrow">Crazy Concepts · GeltraxGT</p>
+  <h1>Idea Incubator</h1>
+  <p class="honest-label">Programmatic generation — template-bounded prototypes, real smoke tests.</p>
+  <p class="lede">One crazy micro-project per run: a domain, a mechanic and a twist are
+  combined programmatically, prototyped as a small playable page, smoke-tested for
+  real, and added to this gallery. No LLM is required or called. Pick a card to open
+  the prototype.</p>
+</header>
+
+<main>
+  <section aria-labelledby="gallery-heading">
+    <div class="gallery-toolbar">
+      <h2 id="gallery-heading">Hatched prototypes</h2>
+      <div class="family-filter" id="family-filter" role="group" aria-label="Filter by family">
+        <button type="button" class="filter-button" data-family="" aria-pressed="true">All families</button>
+      </div>
+    </div>
+
+    <p class="gallery-status" id="gallery-status" role="status" aria-live="polite">Loading prototypes…</p>
+
+    <div class="gallery-state" id="gallery-loading">
+      <p class="loading-line"><span class="loading-dot" aria-hidden="true"></span>Loading the gallery index…</p>
+      <p class="state-note">Fetching <code>../prototypes/index.json</code>. If this stays here,
+      serve the repository root over HTTP — browsers block the fetch from a bare file page in some setups.</p>
+    </div>
+
+    <div class="gallery-state" id="gallery-error" role="alert" hidden>
+      <h3>The gallery index could not be loaded</h3>
+      <p class="state-note" id="gallery-error-detail">Something went wrong while fetching the prototype list.</p>
+      <button type="button" class="retry-button" id="gallery-retry">Try again</button>
+    </div>
+
+    <div class="gallery-state" id="gallery-empty" hidden>
+      <h3 id="gallery-empty-heading">Nothing has hatched yet</h3>
+      <p class="state-note" id="gallery-empty-detail">The incubator is warm but empty. Hatch the first
+      prototype with <code>python3 -m incubator hatch</code> and it will appear here.</p>
+      <button type="button" class="retry-button" id="gallery-clear-filter" hidden>Show all families</button>
+    </div>
+
+    <ul class="card-grid" id="card-grid"></ul>
+
+    <noscript>
+      <div class="gallery-state">
+        <h3>JavaScript is off</h3>
+        <p class="state-note">The gallery list is loaded from <code>../prototypes/index.json</code> with
+        JavaScript. Enable it to browse the prototypes, or open that index file directly.</p>
+      </div>
+    </noscript>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>Every prototype is a standalone page with no external resources, and each one
+  passed its smoke test before joining the gallery. Hatch dates are real dates —
+  nothing is backdated.</p>
+</footer>
+
+<script src="gallery.js"></script>
+</body>
+</html>
