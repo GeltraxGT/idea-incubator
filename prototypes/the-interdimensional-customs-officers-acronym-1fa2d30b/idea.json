@@ -1,0 +1,32 @@
+{
+  "domain": "interdimensional customs officers",
+  "family": "text-toy",
+  "hatched": "2026-12-12",
+  "id": "the-interdimensional-customs-officers-acronym-1fa2d30b",
+  "mechanic": "acronym inventor",
+  "palette": [
+    "#2b1215",
+    "#421d22",
+    "#fb7185",
+    "#fbbf24",
+    "#fff1f2"
+  ],
+  "params": {
+    "entity_count": 13,
+    "gravity": 1.93,
+    "grid_size": 16,
+    "hero": "Scout Meridian",
+    "particle_count": 170,
+    "rng_seed": 1694825592,
+    "row_count": 14,
+    "speed": 3,
+    "target_score": 15,
+    "tempo": 112,
+    "threshold": 55,
+    "unit": "fireflies"
+  },
+  "pitch": "A text toy about interdimensional customs officers, built around an acronym inventor, except scores are awarded by a panel of cats.",
+  "seed": "2026-12-12",
+  "title": "The Interdimensional Customs Officers Acronym Inventor",
+  "twist": "scores are awarded by a panel of cats"
+}

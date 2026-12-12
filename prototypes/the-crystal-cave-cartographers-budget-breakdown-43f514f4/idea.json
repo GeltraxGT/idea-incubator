@@ -1,0 +1,32 @@
+{
+  "domain": "crystal cave cartographers",
+  "family": "data-tool",
+  "hatched": "2026-12-12",
+  "id": "the-crystal-cave-cartographers-budget-breakdown-43f514f4",
+  "mechanic": "budget breakdown explorer",
+  "palette": [
+    "#fff1e6",
+    "#ffffff",
+    "#e4572e",
+    "#177e89",
+    "#33231c"
+  ],
+  "params": {
+    "entity_count": 6,
+    "gravity": 0.99,
+    "grid_size": 12,
+    "hero": "Professor Wobble",
+    "particle_count": 153,
+    "rng_seed": 614163561,
+    "row_count": 15,
+    "speed": 4,
+    "target_score": 20,
+    "tempo": 60,
+    "threshold": 53,
+    "unit": "dumplings"
+  },
+  "pitch": "A data tool about crystal cave cartographers, built around a budget breakdown explorer, except everything is narrated by a suspicious parrot.",
+  "seed": "seed-epsilon",
+  "title": "The Crystal Cave Cartographers Budget Breakdown Explorer",
+  "twist": "everything is narrated by a suspicious parrot"
+}

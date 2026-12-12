@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inspector Fern&#x27;s Orbiting Glyph Garden — Idea Incubator</title>
+<style>
+:root {
+  --bg: #e6f2f8; --surface: #ffffff; --accent: #0284c7;
+  --accent2: #db2777; --ink: #0c2d3d;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: ui-rounded, "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  line-height: 1.5;
+}
+main { max-width: 960px; margin: 0 auto; padding: 28px 20px 48px; }
+.honest {
+  text-transform: uppercase; letter-spacing: 0.14em; font-size: 11px;
+  opacity: 0.75; margin: 0 0 8px;
+}
+h1 { font-size: clamp(28px, 5vw, 44px); line-height: 1.08; margin: 0 0 10px; }
+.pitch { font-size: 18px; margin: 0 0 14px; max-width: 68ch; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip {
+  border: 1px solid var(--accent); color: var(--ink); border-radius: 999px;
+  padding: 2px 12px; font-size: 13px;
+}
+.stage {
+  background: var(--surface); border: 1px solid var(--accent);
+  border-radius: 16px; padding: 18px;
+}
+canvas {
+  display: block; width: 100%; height: auto; border-radius: 10px;
+  background: var(--bg); touch-action: none;
+}
+.controls {
+  display: flex; flex-wrap: wrap; gap: 12px; align-items: end;
+  margin-top: 14px;
+}
+.controls label { display: grid; gap: 4px; font-size: 13px; }
+button, select, input[type="search"], textarea {
+  font: inherit; color: var(--ink); background: var(--bg);
+  border: 1px solid var(--accent); border-radius: 8px; padding: 8px 12px;
+}
+button { cursor: pointer; background: var(--accent); color: var(--bg); font-weight: 700; }
+button.secondary { background: var(--bg); color: var(--ink); }
+button:hover, select:hover { border-color: var(--accent2); }
+:focus-visible { outline: 3px solid var(--accent2); outline-offset: 2px; }
+input[type="range"] { accent-color: var(--accent); }
+.hud { display: flex; flex-wrap: wrap; gap: 18px; font-size: 16px; margin: 12px 0 0; }
+.hud strong { color: var(--accent); font-variant-numeric: tabular-nums; }
+.status { min-height: 1.5em; margin: 8px 0 0; }
+.flavour { opacity: 0.85; margin: 18px 0 0; }
+table { width: 100%; border-collapse: collapse; margin-top: 14px; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--accent); }
+textarea { width: 100%; min-height: 96px; resize: vertical; }
+.output {
+  white-space: pre-wrap; background: var(--bg); border: 1px dashed var(--accent2);
+  border-radius: 10px; padding: 14px; min-height: 96px; font-size: 17px;
+}
+</style>
+</head>
+<body>
+<main>
+<p class="honest">Idea Incubator · programmatic generation — template-bounded prototype</p>
+<h1>Inspector Fern&#x27;s Orbiting Glyph Garden</h1>
+<p class="pitch">A visual toy about pirate weather forecasters, built around an orbiting glyph garden, except all doors lead to the same broom cupboard.</p>
+<div class="chips"><span class="chip">visual-toy</span><span class="chip">orbiting glyph garden</span><span class="chip">pirate weather forecasters</span></div>
+<section class="stage">
+<canvas id="scene" width="640" height="400" aria-label="Generative animated canvas"></canvas>
+<p class="hud">
+  <span>Particles <strong id="countOut">0</strong></span>
+  <span>Pointer <strong id="pointerOut">idle</strong></span>
+</p>
+<p class="status" id="status" role="status"></p>
+<div class="controls">
+  <label>Swirl <input id="swirl" type="range" min="0" max="100" step="1"></label>
+  <label>Trail <input id="trail" type="range" min="0" max="95" step="1"></label>
+  <label>Particles <input id="count" type="range" min="20" max="400" step="10"></label>
+  <button id="burstBtn" type="button">Burst</button>
+  <button id="reseedBtn" type="button" class="secondary">Reseed</button>
+  <button id="pauseBtn" type="button" class="secondary">Pause</button>
+</div>
+<p>Move your pointer over the canvas to bend the flow. Every run is seeded
+from the idea, so Reseed walks a deterministic sequence of scenes.</p>
+</section>
+<p class="flavour">Domain: <strong>pirate weather forecasters</strong> · Mechanic: <strong>orbiting glyph garden</strong> · Twist: <strong>all doors lead to the same broom cupboard</strong>.</p>
+</main>
+<script>
+var IDEA = {"domain": "pirate weather forecasters", "family": "visual-toy", "id": "inspector-fern-s-orbiting-glyph-garden-d9c30acf", "mechanic": "orbiting glyph garden", "palette": ["#e6f2f8", "#ffffff", "#0284c7", "#db2777", "#0c2d3d"], "params": {"entity_count": 14, "gravity": 1.51, "grid_size": 12, "hero": "Inspector Fern", "particle_count": 203, "rng_seed": 1590671679, "row_count": 11, "speed": 3, "target_score": 12, "tempo": 93, "threshold": 37, "unit": "bubbles"}, "pitch": "A visual toy about pirate weather forecasters, built around an orbiting glyph garden, except all doors lead to the same broom cupboard.", "seed": "seed-beta", "title": "Inspector Fern's Orbiting Glyph Garden", "twist": "all doors lead to the same broom cupboard"};
+var P = Object.assign({
+  rng_seed: 12345, speed: 3, target_score: 12, entity_count: 10,
+  particle_count: 120, row_count: 14, gravity: 1, tempo: 100,
+  threshold: 40, grid_size: 12, hero: "Captain Brine", unit: "marbles"
+}, IDEA.params || {});
+function el(id) { return document.getElementById(id); }
+function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
+function mulberry32(seed) {
+  var a = seed >>> 0;
+  return function () {
+    a = (a + 0x6D2B79F5) >>> 0;
+    var t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+function escHtml(s) {
+  return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+function hexToRgba(hex, alpha) {
+  var n = parseInt(hex.slice(1), 16);
+  return "rgba(" + ((n >> 16) & 255) + "," + ((n >> 8) & 255) + "," +
+    (n & 255) + "," + alpha + ")";
+}
+var W = 640, H = 400;
+function createParticles(count, seed) {
+  var rng = mulberry32(seed);
+  var particles = [];
+  for (var i = 0; i < count; i++) {
+    particles.push({
+      x: rng() * W, y: rng() * H,
+      vx: (rng() - 0.5) * 1.6, vy: (rng() - 0.5) * 1.6,
+      size: 1 + rng() * 2.6, tone: i % 2
+    });
+  }
+  return particles;
+}
+function wrap(v, max) {
+  if (v < 0) return v + max;
+  if (v >= max) return v - max;
+  return v;
+}
+function stepParticles(particles, pointer, swirl, tick) {
+  for (var i = 0; i < particles.length; i++) {
+    var p = particles[i];
+    var angle = Math.sin((p.x + tick * 0.7) * 0.012) +
+      Math.cos((p.y - tick * 0.5) * 0.014);
+    p.vx += Math.cos(angle * Math.PI) * 0.03;
+    p.vy += Math.sin(angle * Math.PI) * 0.03;
+    if (pointer && pointer.active) {
+      var dx = p.x - pointer.x, dy = p.y - pointer.y;
+      var distSq = dx * dx + dy * dy + 40;
+      var pull = (swirl / 100) * 900 / distSq;
+      p.vx += (-dy / Math.sqrt(distSq)) * pull;
+      p.vy += (dx / Math.sqrt(distSq)) * pull;
+    }
+    p.vx *= 0.96; p.vy *= 0.96;
+    p.x = wrap(p.x + p.vx, W);
+    p.y = wrap(p.y + p.vy, H);
+  }
+  return particles;
+}
+function averageEnergy(particles) {
+  if (!particles.length) return 0;
+  var total = 0;
+  particles.forEach(function (p) { total += Math.sqrt(p.vx * p.vx + p.vy * p.vy); });
+  return total / particles.length;
+}
+window.__selfTest = function () {
+  var a = createParticles(30, 4242);
+  var b = createParticles(30, 4242);
+  if (a.length !== 30 || a[0].x !== b[0].x || a[0].y !== b[0].y) return false;
+  var before = { x: a[0].x, y: a[0].y };
+  stepParticles(a, { x: 320, y: 200, active: true }, 70, 12);
+  var moved = a.some(function (p) { return p.x !== before.x || p.y !== before.y; });
+  if (!moved) return false;
+  var bounded = a.every(function (p) {
+    return isFinite(p.x) && isFinite(p.y) && p.x >= 0 && p.x < W && p.y >= 0 && p.y < H;
+  });
+  if (!bounded) return false;
+  var edge = [{ x: W - 1, y: 10, vx: 50, vy: 0, size: 2, tone: 0 }];
+  stepParticles(edge, null, 0, 0);
+  if (!(edge[0].x >= 0 && edge[0].x < W)) return false;
+  if (!(averageEnergy(a) >= 0)) return false;
+  return true;
+};
+(function initVisual() {
+  var canvas = el("scene");
+  if (!canvas || !canvas.getContext) return;
+  var ctx = canvas.getContext("2d");
+  var seed = P.rng_seed;
+  var particles = createParticles(P.particle_count, seed);
+  var pointer = { x: W / 2, y: H / 2, active: false };
+  var running = true, tick = 0;
+  el("swirl").value = String(30 + P.speed * 10);
+  el("trail").value = "72";
+  el("count").value = String(P.particle_count);
+  function syncHud() {
+    el("countOut").textContent = String(particles.length);
+    el("pointerOut").textContent = pointer.active ? "bending flow" : "idle";
+  }
+  function paintBackground(alpha) {
+    ctx.fillStyle = hexToRgba(IDEA.palette[0], alpha);
+    ctx.fillRect(0, 0, W, H);
+  }
+  function frame() {
+    if (!running) return;
+    tick += 1;
+    var trail = Number(el("trail").value || 72);
+    paintBackground(1 - trail / 100);
+    stepParticles(particles, pointer, Number(el("swirl").value || 50), tick);
+    particles.forEach(function (p) {
+      ctx.beginPath();
+      ctx.fillStyle = p.tone ? IDEA.palette[3] : IDEA.palette[2];
+      ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+      ctx.fill();
+    });
+    if (pointer.active) {
+      ctx.beginPath();
+      ctx.strokeStyle = IDEA.palette[4];
+      ctx.arc(pointer.x, pointer.y, 18, 0, Math.PI * 2);
+      ctx.stroke();
+    }
+    requestAnimationFrame(frame);
+  }
+  function setPointer(event) {
+    var rect = canvas.getBoundingClientRect();
+    var clientX = event.touches ? event.touches[0].clientX : event.clientX;
+    var clientY = event.touches ? event.touches[0].clientY : event.clientY;
+    pointer.x = (clientX - rect.left) * (W / rect.width);
+    pointer.y = (clientY - rect.top) * (H / rect.height);
+    pointer.active = true;
+    syncHud();
+  }
+  canvas.addEventListener("pointermove", setPointer);
+  canvas.addEventListener("touchmove", function (e) { setPointer(e); e.preventDefault(); });
+  canvas.addEventListener("pointerleave", function () { pointer.active = false; syncHud(); });
+  el("count").addEventListener("input", function () {
+    particles = createParticles(Number(el("count").value || P.particle_count), seed);
+    paintBackground(1); syncHud();
+  });
+  el("burstBtn").addEventListener("click", function () {
+    particles.forEach(function (p) {
+      var dx = p.x - W / 2, dy = p.y - H / 2;
+      var d = Math.sqrt(dx * dx + dy * dy) + 10;
+      p.vx += (dx / d) * 4; p.vy += (dy / d) * 4;
+    });
+    el("status").textContent = "Burst from the centre.";
+  });
+  el("reseedBtn").addEventListener("click", function () {
+    seed = (seed * 1103515245 + 12345) % 2147483647;
+    particles = createParticles(particles.length, seed);
+    paintBackground(1);
+    el("status").textContent = "New deterministic scene, seed " + seed + ".";
+    syncHud();
+  });
+  el("pauseBtn").addEventListener("click", function () {
+    running = !running;
+    el("pauseBtn").textContent = running ? "Pause" : "Resume";
+    if (running) requestAnimationFrame(frame);
+  });
+  paintBackground(1);
+  el("status").textContent = P.hero + " tends this " + IDEA.mechanic + ".";
+  syncHud();
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>

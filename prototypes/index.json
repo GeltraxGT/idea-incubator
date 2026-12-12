@@ -1,0 +1,72 @@
+{
+  "generated_from": "prototypes/",
+  "count": 6,
+  "prototypes": [
+    {
+      "id": "captain-brine-s-reflex-duel-e2a6142a",
+      "title": "Captain Brine's Reflex Duel",
+      "pitch": "A mini game about antique robot repair shops, built around a reflex duel, except everything is slightly too large for its container.",
+      "family": "mini-game",
+      "domain": "antique robot repair shops",
+      "mechanic": "reflex duel",
+      "twist": "everything is slightly too large for its container",
+      "hatched": "2026-12-12",
+      "path": "captain-brine-s-reflex-duel-e2a6142a/"
+    },
+    {
+      "id": "chief-tumbleweed-s-generative-particle-19945e63",
+      "title": "Chief Tumbleweed's Generative Particle Constellation",
+      "pitch": "A visual toy about sentient vending machines, built around a generative particle constellation, except a rival keeps copying your homework.",
+      "family": "visual-toy",
+      "domain": "sentient vending machines",
+      "mechanic": "generative particle constellation",
+      "twist": "a rival keeps copying your homework",
+      "hatched": "2026-12-12",
+      "path": "chief-tumbleweed-s-generative-particle-19945e63/"
+    },
+    {
+      "id": "inspector-fern-s-orbiting-glyph-garden-d9c30acf",
+      "title": "Inspector Fern's Orbiting Glyph Garden",
+      "pitch": "A visual toy about pirate weather forecasters, built around an orbiting glyph garden, except all doors lead to the same broom cupboard.",
+      "family": "visual-toy",
+      "domain": "pirate weather forecasters",
+      "mechanic": "orbiting glyph garden",
+      "twist": "all doors lead to the same broom cupboard",
+      "hatched": "2026-12-12",
+      "path": "inspector-fern-s-orbiting-glyph-garden-d9c30acf/"
+    },
+    {
+      "id": "the-crystal-cave-cartographers-budget-breakdown-43f514f4",
+      "title": "The Crystal Cave Cartographers Budget Breakdown Explorer",
+      "pitch": "A data tool about crystal cave cartographers, built around a budget breakdown explorer, except everything is narrated by a suspicious parrot.",
+      "family": "data-tool",
+      "domain": "crystal cave cartographers",
+      "mechanic": "budget breakdown explorer",
+      "twist": "everything is narrated by a suspicious parrot",
+      "hatched": "2026-12-12",
+      "path": "the-crystal-cave-cartographers-budget-breakdown-43f514f4/"
+    },
+    {
+      "id": "the-interdimensional-customs-officers-acronym-1fa2d30b",
+      "title": "The Interdimensional Customs Officers Acronym Inventor",
+      "pitch": "A text toy about interdimensional customs officers, built around an acronym inventor, except scores are awarded by a panel of cats.",
+      "family": "text-toy",
+      "domain": "interdimensional customs officers",
+      "mechanic": "acronym inventor",
+      "twist": "scores are awarded by a panel of cats",
+      "hatched": "2026-12-12",
+      "path": "the-interdimensional-customs-officers-acronym-1fa2d30b/"
+    },
+    {
+      "id": "the-pirate-weather-forecasters-falling-object-03268cd2",
+      "title": "The Pirate Weather Forecasters Falling-Object Catcher",
+      "pitch": "A mini game about pirate weather forecasters, built around a falling-object catcher, except the narrator keeps spoiling the ending.",
+      "family": "mini-game",
+      "domain": "pirate weather forecasters",
+      "mechanic": "falling-object catcher",
+      "twist": "the narrator keeps spoiling the ending",
+      "hatched": "2026-12-12",
+      "path": "the-pirate-weather-forecasters-falling-object-03268cd2/"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "domain": "pirate weather forecasters",
+  "family": "mini-game",
+  "hatched": "2026-12-12",
+  "id": "the-pirate-weather-forecasters-falling-object-03268cd2",
+  "mechanic": "falling-object catcher",
+  "palette": [
+    "#fff1e6",
+    "#ffffff",
+    "#e4572e",
+    "#177e89",
+    "#33231c"
+  ],
+  "params": {
+    "entity_count": 12,
+    "gravity": 0.62,
+    "grid_size": 16,
+    "hero": "Professor Wobble",
+    "particle_count": 211,
+    "rng_seed": 564005663,
+    "row_count": 11,
+    "speed": 4,
+    "target_score": 10,
+    "tempo": 110,
+    "threshold": 53,
+    "unit": "bananas"
+  },
+  "pitch": "A mini game about pirate weather forecasters, built around a falling-object catcher, except the narrator keeps spoiling the ending.",
+  "seed": "seed-zeta",
+  "title": "The Pirate Weather Forecasters Falling-Object Catcher",
+  "twist": "the narrator keeps spoiling the ending"
+}
