@@ -1,0 +1,53 @@
+name: Hatch
+
+# Daily hatch: invent one crazy micro-project, prototype it, smoke-test
+# it for real, and commit it to the gallery. Real dates only — the seed
+# is today's date (UTC), never backdated. Programmatic generation,
+# template-bounded; no LLM is called.
+
+on:
+  schedule:
+    # Daily at 06:17 UTC.
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hatch
+  cancel-in-progress: false
+
+jobs:
+  hatch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Hatch today's prototype
+        run: |
+          set +e
+          python -m incubator hatch
+          code=$?
+          set -e
+          if [ "$code" -eq 2 ]; then
+            echo "Already hatched for today (exit 2) — nothing to do."
+            exit 0
+          fi
+          exit "$code"
+
+      - name: Commit and push new prototype
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add prototypes/
+          if git diff --cached --quiet; then
+            echo "No changes under prototypes/ — nothing to commit."
+            exit 0
+          fi
+          git commit -m "Hatch: $(date -u +%F) prototype"
+          git push
