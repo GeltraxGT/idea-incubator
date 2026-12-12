@@ -1,0 +1,32 @@
+{
+  "domain": "antique robot repair shops",
+  "family": "mini-game",
+  "hatched": "2026-12-12",
+  "id": "captain-brine-s-reflex-duel-e2a6142a",
+  "mechanic": "reflex duel",
+  "palette": [
+    "#10251a",
+    "#1b3a2a",
+    "#a3e635",
+    "#fbbf24",
+    "#ecfdf5"
+  ],
+  "params": {
+    "entity_count": 13,
+    "gravity": 1.76,
+    "grid_size": 12,
+    "hero": "Captain Brine",
+    "particle_count": 149,
+    "rng_seed": 793014507,
+    "row_count": 18,
+    "speed": 2,
+    "target_score": 12,
+    "tempo": 154,
+    "threshold": 29,
+    "unit": "buttons"
+  },
+  "pitch": "A mini game about antique robot repair shops, built around a reflex duel, except everything is slightly too large for its container.",
+  "seed": "seed-eta",
+  "title": "Captain Brine's Reflex Duel",
+  "twist": "everything is slightly too large for its container"
+}

@@ -1,0 +1,32 @@
+{
+  "domain": "sentient vending machines",
+  "family": "visual-toy",
+  "hatched": "2026-12-12",
+  "id": "chief-tumbleweed-s-generative-particle-19945e63",
+  "mechanic": "generative particle constellation",
+  "palette": [
+    "#f7f0dd",
+    "#fffaf0",
+    "#b45309",
+    "#0f766e",
+    "#2b2118"
+  ],
+  "params": {
+    "entity_count": 9,
+    "gravity": 1.91,
+    "grid_size": 8,
+    "hero": "Chief Tumbleweed",
+    "particle_count": 75,
+    "rng_seed": 1836804638,
+    "row_count": 15,
+    "speed": 5,
+    "target_score": 10,
+    "tempo": 123,
+    "threshold": 67,
+    "unit": "teaspoons"
+  },
+  "pitch": "A visual toy about sentient vending machines, built around a generative particle constellation, except a rival keeps copying your homework.",
+  "seed": "seed-iota",
+  "title": "Chief Tumbleweed's Generative Particle Constellation",
+  "twist": "a rival keeps copying your homework"
+}

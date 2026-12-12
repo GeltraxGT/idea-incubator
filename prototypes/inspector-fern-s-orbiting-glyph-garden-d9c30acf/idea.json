@@ -1,0 +1,32 @@
+{
+  "domain": "pirate weather forecasters",
+  "family": "visual-toy",
+  "hatched": "2026-12-12",
+  "id": "inspector-fern-s-orbiting-glyph-garden-d9c30acf",
+  "mechanic": "orbiting glyph garden",
+  "palette": [
+    "#e6f2f8",
+    "#ffffff",
+    "#0284c7",
+    "#db2777",
+    "#0c2d3d"
+  ],
+  "params": {
+    "entity_count": 14,
+    "gravity": 1.51,
+    "grid_size": 12,
+    "hero": "Inspector Fern",
+    "particle_count": 203,
+    "rng_seed": 1590671679,
+    "row_count": 11,
+    "speed": 3,
+    "target_score": 12,
+    "tempo": 93,
+    "threshold": 37,
+    "unit": "bubbles"
+  },
+  "pitch": "A visual toy about pirate weather forecasters, built around an orbiting glyph garden, except all doors lead to the same broom cupboard.",
+  "seed": "seed-beta",
+  "title": "Inspector Fern's Orbiting Glyph Garden",
+  "twist": "all doors lead to the same broom cupboard"
+}
