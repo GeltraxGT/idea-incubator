@@ -1,0 +1,19 @@
+#!/usr/bin/env python3
+"""Thin wrapper around incubator.cli:main.
+
+Canonical invocation is ``python3 -m incubator ...`` from the repo root;
+this script exists for convenience (``bin/incubator hatch``). Note the
+exec bit may be lost through some distribution paths — in that case use
+``python3 -m incubator`` or ``python3 bin/incubator`` instead.
+"""
+
+import sys
+from pathlib import Path
+
+# Make the repo root importable when run as bin/incubator from anywhere.
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from incubator.cli import main  # noqa: E402
+
+if __name__ == "__main__":
+    raise SystemExit(main())
