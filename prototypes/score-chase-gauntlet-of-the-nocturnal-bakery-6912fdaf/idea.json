@@ -1,0 +1,32 @@
+{
+  "domain": "nocturnal bakery delivery riders",
+  "family": "mini-game",
+  "hatched": "2026-12-13",
+  "id": "score-chase-gauntlet-of-the-nocturnal-bakery-6912fdaf",
+  "mechanic": "score-chase gauntlet",
+  "palette": [
+    "#e6f2f8",
+    "#ffffff",
+    "#0284c7",
+    "#db2777",
+    "#0c2d3d"
+  ],
+  "params": {
+    "entity_count": 13,
+    "gravity": 0.75,
+    "grid_size": 12,
+    "hero": "Captain Brine",
+    "particle_count": 117,
+    "rng_seed": 478404346,
+    "row_count": 14,
+    "speed": 2,
+    "target_score": 8,
+    "tempo": 69,
+    "threshold": 38,
+    "unit": "starlight"
+  },
+  "pitch": "A mini game about nocturnal bakery delivery riders, built around a score-chase gauntlet, except the final level is a committee meeting.",
+  "seed": "2026-12-13",
+  "title": "Score-Chase Gauntlet of the Nocturnal Bakery Delivery Riders",
+  "twist": "the final level is a committee meeting"
+}

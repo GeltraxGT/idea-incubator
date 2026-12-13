@@ -1,7 +1,18 @@
 {
   "generated_from": "prototypes/",
-  "count": 6,
+  "count": 7,
   "prototypes": [
+    {
+      "id": "score-chase-gauntlet-of-the-nocturnal-bakery-6912fdaf",
+      "title": "Score-Chase Gauntlet of the Nocturnal Bakery Delivery Riders",
+      "pitch": "A mini game about nocturnal bakery delivery riders, built around a score-chase gauntlet, except the final level is a committee meeting.",
+      "family": "mini-game",
+      "domain": "nocturnal bakery delivery riders",
+      "mechanic": "score-chase gauntlet",
+      "twist": "the final level is a committee meeting",
+      "hatched": "2026-12-13",
+      "path": "score-chase-gauntlet-of-the-nocturnal-bakery-6912fdaf/"
+    },
     {
       "id": "captain-brine-s-reflex-duel-e2a6142a",
       "title": "Captain Brine's Reflex Duel",
