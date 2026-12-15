@@ -1,7 +1,18 @@
 {
   "generated_from": "prototypes/",
-  "count": 7,
+  "count": 8,
   "prototypes": [
+    {
+      "id": "agent-marigold-s-falling-object-catcher-ed1c3515",
+      "title": "Agent Marigold's Falling-Object Catcher",
+      "pitch": "A mini game about Martian greenhouse gardeners, built around a falling-object catcher, except the weather has opinions.",
+      "family": "mini-game",
+      "domain": "Martian greenhouse gardeners",
+      "mechanic": "falling-object catcher",
+      "twist": "the weather has opinions",
+      "hatched": "2026-12-15",
+      "path": "agent-marigold-s-falling-object-catcher-ed1c3515/"
+    },
     {
       "id": "score-chase-gauntlet-of-the-nocturnal-bakery-6912fdaf",
       "title": "Score-Chase Gauntlet of the Nocturnal Bakery Delivery Riders",
