@@ -1,0 +1,32 @@
+{
+  "domain": "sentient vending machines",
+  "family": "mini-game",
+  "hatched": "2026-12-16",
+  "id": "score-chase-gauntlet-of-the-sentient-vending-bf2fa8c8",
+  "mechanic": "score-chase gauntlet",
+  "palette": [
+    "#e8f6f0",
+    "#ffffff",
+    "#0d9488",
+    "#f59e0b",
+    "#12332b"
+  ],
+  "params": {
+    "entity_count": 9,
+    "gravity": 0.97,
+    "grid_size": 16,
+    "hero": "Professor Wobble",
+    "particle_count": 196,
+    "rng_seed": 1446725863,
+    "row_count": 15,
+    "speed": 5,
+    "target_score": 8,
+    "tempo": 142,
+    "threshold": 28,
+    "unit": "bananas"
+  },
+  "pitch": "A mini game about sentient vending machines, built around a score-chase gauntlet, except a mysterious benefactor pays in riddles.",
+  "seed": "2026-12-16",
+  "title": "Score-Chase Gauntlet of the Sentient Vending Machines",
+  "twist": "a mysterious benefactor pays in riddles"
+}

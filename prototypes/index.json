@@ -1,7 +1,18 @@
 {
   "generated_from": "prototypes/",
-  "count": 8,
+  "count": 9,
   "prototypes": [
+    {
+      "id": "score-chase-gauntlet-of-the-sentient-vending-bf2fa8c8",
+      "title": "Score-Chase Gauntlet of the Sentient Vending Machines",
+      "pitch": "A mini game about sentient vending machines, built around a score-chase gauntlet, except a mysterious benefactor pays in riddles.",
+      "family": "mini-game",
+      "domain": "sentient vending machines",
+      "mechanic": "score-chase gauntlet",
+      "twist": "a mysterious benefactor pays in riddles",
+      "hatched": "2026-12-16",
+      "path": "score-chase-gauntlet-of-the-sentient-vending-bf2fa8c8/"
+    },
     {
       "id": "agent-marigold-s-falling-object-catcher-ed1c3515",
       "title": "Agent Marigold's Falling-Object Catcher",

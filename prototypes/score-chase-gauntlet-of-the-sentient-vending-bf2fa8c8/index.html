@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Score-Chase Gauntlet of the Sentient Vending Machines — Idea Incubator</title>
+<style>
+:root {
+  --bg: #e8f6f0; --surface: #ffffff; --accent: #0d9488;
+  --accent2: #f59e0b; --ink: #12332b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: ui-rounded, "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  line-height: 1.5;
+}
+main { max-width: 960px; margin: 0 auto; padding: 28px 20px 48px; }
+.honest {
+  text-transform: uppercase; letter-spacing: 0.14em; font-size: 11px;
+  opacity: 0.75; margin: 0 0 8px;
+}
+h1 { font-size: clamp(28px, 5vw, 44px); line-height: 1.08; margin: 0 0 10px; }
+.pitch { font-size: 18px; margin: 0 0 14px; max-width: 68ch; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip {
+  border: 1px solid var(--accent); color: var(--ink); border-radius: 999px;
+  padding: 2px 12px; font-size: 13px;
+}
+.stage {
+  background: var(--surface); border: 1px solid var(--accent);
+  border-radius: 16px; padding: 18px;
+}
+canvas {
+  display: block; width: 100%; height: auto; border-radius: 10px;
+  background: var(--bg); touch-action: none;
+}
+.controls {
+  display: flex; flex-wrap: wrap; gap: 12px; align-items: end;
+  margin-top: 14px;
+}
+.controls label { display: grid; gap: 4px; font-size: 13px; }
+button, select, input[type="search"], textarea {
+  font: inherit; color: var(--ink); background: var(--bg);
+  border: 1px solid var(--accent); border-radius: 8px; padding: 8px 12px;
+}
+button { cursor: pointer; background: var(--accent); color: var(--bg); font-weight: 700; }
+button.secondary { background: var(--bg); color: var(--ink); }
+button:hover, select:hover { border-color: var(--accent2); }
+:focus-visible { outline: 3px solid var(--accent2); outline-offset: 2px; }
+input[type="range"] { accent-color: var(--accent); }
+.hud { display: flex; flex-wrap: wrap; gap: 18px; font-size: 16px; margin: 12px 0 0; }
+.hud strong { color: var(--accent); font-variant-numeric: tabular-nums; }
+.status { min-height: 1.5em; margin: 8px 0 0; }
+.flavour { opacity: 0.85; margin: 18px 0 0; }
+table { width: 100%; border-collapse: collapse; margin-top: 14px; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--accent); }
+textarea { width: 100%; min-height: 96px; resize: vertical; }
+.output {
+  white-space: pre-wrap; background: var(--bg); border: 1px dashed var(--accent2);
+  border-radius: 10px; padding: 14px; min-height: 96px; font-size: 17px;
+}
+</style>
+</head>
+<body>
+<main>
+<p class="honest">Idea Incubator · programmatic generation — template-bounded prototype</p>
+<h1>Score-Chase Gauntlet of the Sentient Vending Machines</h1>
+<p class="pitch">A mini game about sentient vending machines, built around a score-chase gauntlet, except a mysterious benefactor pays in riddles.</p>
+<div class="chips"><span class="chip">mini-game</span><span class="chip">score-chase gauntlet</span><span class="chip">sentient vending machines</span></div>
+<section class="stage">
+<canvas id="game" width="640" height="400" aria-label="Playable catching game canvas"></canvas>
+<p class="hud">
+  <span>Score <strong id="score">0</strong></span>
+  <span>Lives <strong id="lives">3</strong></span>
+  <span>Target <strong id="target">0</strong></span>
+</p>
+<p class="status" id="status" role="status"></p>
+<div class="controls">
+  <button id="startBtn" type="button">Start</button>
+  <button id="pauseBtn" type="button" class="secondary">Pause</button>
+  <button id="resetBtn" type="button" class="secondary">Restart</button>
+</div>
+<p>Catch the glowing orbs with the paddle (mouse, touch, or arrow keys).
+Dodge the spiked hazards — catching one, or letting an orb fall, costs a life.
+Reach the target score to win.</p>
+</section>
+<p class="flavour">Domain: <strong>sentient vending machines</strong> · Mechanic: <strong>score-chase gauntlet</strong> · Twist: <strong>a mysterious benefactor pays in riddles</strong>.</p>
+</main>
+<script>
+var IDEA = {"domain": "sentient vending machines", "family": "mini-game", "id": "score-chase-gauntlet-of-the-sentient-vending-bf2fa8c8", "mechanic": "score-chase gauntlet", "palette": ["#e8f6f0", "#ffffff", "#0d9488", "#f59e0b", "#12332b"], "params": {"entity_count": 9, "gravity": 0.97, "grid_size": 16, "hero": "Professor Wobble", "particle_count": 196, "rng_seed": 1446725863, "row_count": 15, "speed": 5, "target_score": 8, "tempo": 142, "threshold": 28, "unit": "bananas"}, "pitch": "A mini game about sentient vending machines, built around a score-chase gauntlet, except a mysterious benefactor pays in riddles.", "seed": "2026-12-16", "title": "Score-Chase Gauntlet of the Sentient Vending Machines", "twist": "a mysterious benefactor pays in riddles"};
+var P = Object.assign({
+  rng_seed: 12345, speed: 3, target_score: 12, entity_count: 10,
+  particle_count: 120, row_count: 14, gravity: 1, tempo: 100,
+  threshold: 40, grid_size: 12, hero: "Captain Brine", unit: "marbles"
+}, IDEA.params || {});
+function el(id) { return document.getElementById(id); }
+function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
+function mulberry32(seed) {
+  var a = seed >>> 0;
+  return function () {
+    a = (a + 0x6D2B79F5) >>> 0;
+    var t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+function escHtml(s) {
+  return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+function hexToRgba(hex, alpha) {
+  var n = parseInt(hex.slice(1), 16);
+  return "rgba(" + ((n >> 16) & 255) + "," + ((n >> 8) & 255) + "," +
+    (n & 255) + "," + alpha + ")";
+}
+var W = 640, H = 400, PADDLE_Y = 368, PADDLE_H = 12;
+function createState() {
+  return {
+    score: 0, lives: 3, target: P.target_score, speed: P.speed,
+    paddleX: W / 2, paddleW: 96, orbs: [], spawnIn: 20,
+    over: false, won: false, tick: 0
+  };
+}
+function spawnOrb(state, rng) {
+  var hazard = rng() < 0.28;
+  var orb = {
+    x: 24 + rng() * (W - 48), y: -16, r: hazard ? 13 : 12,
+    vy: (1.6 + state.speed * 0.55 + rng() * 1.4) * P.gravity,
+    hazard: hazard
+  };
+  state.orbs.push(orb);
+  return orb;
+}
+function movePaddle(state, x) {
+  state.paddleX = clamp(x, state.paddleW / 2, W - state.paddleW / 2);
+  return state.paddleX;
+}
+function stepGame(state, rng) {
+  if (state.over) return state;
+  state.tick += 1;
+  state.spawnIn -= 1;
+  if (state.spawnIn <= 0) {
+    spawnOrb(state, rng);
+    state.spawnIn = Math.max(26, 74 - state.speed * 8);
+  }
+  var kept = [];
+  for (var i = 0; i < state.orbs.length; i++) {
+    var orb = state.orbs[i];
+    orb.y += orb.vy;
+    var caught = orb.y + orb.r >= PADDLE_Y && orb.y - orb.r <= PADDLE_Y + PADDLE_H &&
+      Math.abs(orb.x - state.paddleX) <= state.paddleW / 2 + orb.r * 0.4;
+    if (caught) {
+      if (orb.hazard) state.lives -= 1; else state.score += 1;
+      continue;
+    }
+    if (orb.y - orb.r > H) {
+      if (!orb.hazard) state.lives -= 1;
+      continue;
+    }
+    kept.push(orb);
+  }
+  state.orbs = kept;
+  if (state.score >= state.target) { state.won = true; state.over = true; }
+  if (state.lives <= 0) { state.lives = 0; state.over = true; }
+  return state;
+}
+window.__selfTest = function () {
+  var rng = mulberry32(P.rng_seed);
+  var s = createState();
+  s.spawnIn = 100000;
+  s.orbs.push({ x: s.paddleX, y: PADDLE_Y - 8, r: 12, vy: 4, hazard: false });
+  stepGame(s, rng);
+  if (s.score !== 1) return false;
+  s.orbs.push({ x: s.paddleX, y: PADDLE_Y - 8, r: 13, vy: 4, hazard: true });
+  stepGame(s, rng);
+  if (s.lives !== 2) return false;
+  s.score = s.target - 1;
+  s.orbs.push({ x: s.paddleX, y: PADDLE_Y - 8, r: 12, vy: 4, hazard: false });
+  stepGame(s, rng);
+  if (!s.won || !s.over) return false;
+  var a = createState(), b = createState();
+  var firstA = spawnOrb(a, mulberry32(99)).x;
+  var firstB = spawnOrb(b, mulberry32(99)).x;
+  if (firstA !== firstB) return false;
+  if (movePaddle(s, -500) !== s.paddleW / 2) return false;
+  if (movePaddle(s, 5000) !== W - s.paddleW / 2) return false;
+  return true;
+};
+(function initGame() {
+  var canvas = el("game");
+  if (!canvas || !canvas.getContext) return;
+  var ctx = canvas.getContext("2d");
+  var rng = mulberry32(P.rng_seed);
+  var state = createState();
+  var running = false, keys = {};
+  el("target").textContent = String(state.target);
+  function status(msg) { el("status").textContent = msg; }
+  function syncHud() {
+    el("score").textContent = String(state.score);
+    el("lives").textContent = String(state.lives);
+    el("target").textContent = String(state.target);
+  }
+  function draw() {
+    ctx.fillStyle = IDEA.palette[0];
+    ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = hexToRgba(IDEA.palette[2], 0.12);
+    for (var gx = 0; gx < W; gx += 64) ctx.fillRect(gx, 0, 1, H);
+    state.orbs.forEach(function (orb) {
+      ctx.beginPath();
+      ctx.fillStyle = orb.hazard ? IDEA.palette[3] : IDEA.palette[2];
+      ctx.arc(orb.x, orb.y, orb.r, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = IDEA.palette[0];
+      ctx.font = "bold 14px sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText(orb.hazard ? "!" : "+", orb.x, orb.y + 5);
+    });
+    ctx.fillStyle = IDEA.palette[4];
+    ctx.fillRect(state.paddleX - state.paddleW / 2, PADDLE_Y, state.paddleW, PADDLE_H);
+    ctx.fillStyle = IDEA.palette[2];
+    ctx.fillRect(state.paddleX - state.paddleW / 2, PADDLE_Y, state.paddleW, 4);
+    if (!running) {
+      ctx.fillStyle = hexToRgba(IDEA.palette[0], 0.55);
+      ctx.fillRect(0, 0, W, H);
+      ctx.fillStyle = IDEA.palette[4];
+      ctx.font = "bold 26px sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText(state.over ? (state.won ? "You win!" : "Game over") : "Ready?",
+        W / 2, H / 2);
+    }
+  }
+  function frame() {
+    if (!running) return;
+    if (keys.ArrowLeft) movePaddle(state, state.paddleX - 7);
+    if (keys.ArrowRight) movePaddle(state, state.paddleX + 7);
+    stepGame(state, rng);
+    syncHud();
+    draw();
+    if (state.over) {
+      running = false;
+      status(state.won
+        ? P.hero + " wins with " + state.score + " " + P.unit + " caught. Restart to play again."
+        : "Out of lives at " + state.score + " of " + state.target + ". Restart and dodge the hazards.");
+      draw();
+      return;
+    }
+    requestAnimationFrame(frame);
+  }
+  function pointerX(event) {
+    var rect = canvas.getBoundingClientRect();
+    var clientX = event.touches ? event.touches[0].clientX : event.clientX;
+    return (clientX - rect.left) * (W / rect.width);
+  }
+  canvas.addEventListener("pointermove", function (e) { movePaddle(state, pointerX(e)); if (!running) draw(); });
+  canvas.addEventListener("touchmove", function (e) { movePaddle(state, pointerX(e)); e.preventDefault(); });
+  document.addEventListener("keydown", function (e) { keys[e.key] = true; });
+  document.addEventListener("keyup", function (e) { keys[e.key] = false; });
+  el("startBtn").addEventListener("click", function () {
+    if (state.over) { state = createState(); rng = mulberry32(P.rng_seed); }
+    if (!running) { running = true; status("Catch the orbs, dodge the hazards."); requestAnimationFrame(frame); }
+  });
+  el("pauseBtn").addEventListener("click", function () {
+    running = false; status("Paused."); draw();
+  });
+  el("resetBtn").addEventListener("click", function () {
+    state = createState(); rng = mulberry32(P.rng_seed);
+    running = false; syncHud(); status("Fresh run. Press Start."); draw();
+  });
+  syncHud();
+  status(P.hero + " guards the " + IDEA.domain + ". Press Start.");
+  draw();
+})();
+</script>
+</body>
+</html>
