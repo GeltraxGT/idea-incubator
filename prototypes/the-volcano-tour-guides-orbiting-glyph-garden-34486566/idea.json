@@ -1,0 +1,32 @@
+{
+  "domain": "volcano tour guides",
+  "family": "visual-toy",
+  "hatched": "2026-12-17",
+  "id": "the-volcano-tour-guides-orbiting-glyph-garden-34486566",
+  "mechanic": "orbiting glyph garden",
+  "palette": [
+    "#10101e",
+    "#1c1c33",
+    "#38bdf8",
+    "#fb7185",
+    "#eef2ff"
+  ],
+  "params": {
+    "entity_count": 9,
+    "gravity": 0.63,
+    "grid_size": 16,
+    "hero": "Keeper Ember",
+    "particle_count": 164,
+    "rng_seed": 2005693588,
+    "row_count": 18,
+    "speed": 3,
+    "target_score": 20,
+    "tempo": 159,
+    "threshold": 60,
+    "unit": "acorns"
+  },
+  "pitch": "A visual toy about volcano tour guides, built around an orbiting glyph garden, except scores are awarded by a panel of cats.",
+  "seed": "2026-12-17",
+  "title": "The Volcano Tour Guides Orbiting Glyph Garden",
+  "twist": "scores are awarded by a panel of cats"
+}

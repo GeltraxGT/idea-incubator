@@ -1,7 +1,18 @@
 {
   "generated_from": "prototypes/",
-  "count": 9,
+  "count": 10,
   "prototypes": [
+    {
+      "id": "the-volcano-tour-guides-orbiting-glyph-garden-34486566",
+      "title": "The Volcano Tour Guides Orbiting Glyph Garden",
+      "pitch": "A visual toy about volcano tour guides, built around an orbiting glyph garden, except scores are awarded by a panel of cats.",
+      "family": "visual-toy",
+      "domain": "volcano tour guides",
+      "mechanic": "orbiting glyph garden",
+      "twist": "scores are awarded by a panel of cats",
+      "hatched": "2026-12-17",
+      "path": "the-volcano-tour-guides-orbiting-glyph-garden-34486566/"
+    },
     {
       "id": "score-chase-gauntlet-of-the-sentient-vending-bf2fa8c8",
       "title": "Score-Chase Gauntlet of the Sentient Vending Machines",
