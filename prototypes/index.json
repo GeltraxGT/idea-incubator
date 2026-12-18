@@ -1,7 +1,18 @@
 {
   "generated_from": "prototypes/",
-  "count": 10,
+  "count": 11,
   "prototypes": [
+    {
+      "id": "inspector-fern-s-headline-generator-952a3639",
+      "title": "Inspector Fern's Headline Generator",
+      "pitch": "A text toy about deep-sea hydrothermal vents, built around a headline generator, except the floor plan is drawn by a toddler.",
+      "family": "text-toy",
+      "domain": "deep-sea hydrothermal vents",
+      "mechanic": "headline generator",
+      "twist": "the floor plan is drawn by a toddler",
+      "hatched": "2026-12-18",
+      "path": "inspector-fern-s-headline-generator-952a3639/"
+    },
     {
       "id": "the-volcano-tour-guides-orbiting-glyph-garden-34486566",
       "title": "The Volcano Tour Guides Orbiting Glyph Garden",

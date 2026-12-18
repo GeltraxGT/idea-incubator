@@ -1,0 +1,32 @@
+{
+  "domain": "deep-sea hydrothermal vents",
+  "family": "text-toy",
+  "hatched": "2026-12-18",
+  "id": "inspector-fern-s-headline-generator-952a3639",
+  "mechanic": "headline generator",
+  "palette": [
+    "#fff1e6",
+    "#ffffff",
+    "#e4572e",
+    "#177e89",
+    "#33231c"
+  ],
+  "params": {
+    "entity_count": 11,
+    "gravity": 1.84,
+    "grid_size": 12,
+    "hero": "Inspector Fern",
+    "particle_count": 119,
+    "rng_seed": 1834577770,
+    "row_count": 15,
+    "speed": 3,
+    "target_score": 20,
+    "tempo": 108,
+    "threshold": 56,
+    "unit": "acorns"
+  },
+  "pitch": "A text toy about deep-sea hydrothermal vents, built around a headline generator, except the floor plan is drawn by a toddler.",
+  "seed": "2026-12-18",
+  "title": "Inspector Fern's Headline Generator",
+  "twist": "the floor plan is drawn by a toddler"
+}
