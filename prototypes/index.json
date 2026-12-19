@@ -1,7 +1,18 @@
 {
   "generated_from": "prototypes/",
-  "count": 11,
+  "count": 12,
   "prototypes": [
+    {
+      "id": "the-nocturnal-bakery-delivery-riders-haiku-forge-cef87b81",
+      "title": "The Nocturnal Bakery Delivery Riders Haiku Forge",
+      "pitch": "A text toy about nocturnal bakery delivery riders, built around a haiku forge, except a rival keeps copying your homework.",
+      "family": "text-toy",
+      "domain": "nocturnal bakery delivery riders",
+      "mechanic": "haiku forge",
+      "twist": "a rival keeps copying your homework",
+      "hatched": "2026-12-19",
+      "path": "the-nocturnal-bakery-delivery-riders-haiku-forge-cef87b81/"
+    },
     {
       "id": "inspector-fern-s-headline-generator-952a3639",
       "title": "Inspector Fern's Headline Generator",

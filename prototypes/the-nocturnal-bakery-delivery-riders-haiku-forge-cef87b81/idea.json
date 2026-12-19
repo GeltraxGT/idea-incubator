@@ -1,0 +1,32 @@
+{
+  "domain": "nocturnal bakery delivery riders",
+  "family": "text-toy",
+  "hatched": "2026-12-19",
+  "id": "the-nocturnal-bakery-delivery-riders-haiku-forge-cef87b81",
+  "mechanic": "haiku forge",
+  "palette": [
+    "#f3e5cf",
+    "#fff8ea",
+    "#c2410c",
+    "#0369a1",
+    "#3a2a1a"
+  ],
+  "params": {
+    "entity_count": 7,
+    "gravity": 1.09,
+    "grid_size": 16,
+    "hero": "Admiral Puddle",
+    "particle_count": 104,
+    "rng_seed": 405331209,
+    "row_count": 14,
+    "speed": 2,
+    "target_score": 15,
+    "tempo": 120,
+    "threshold": 53,
+    "unit": "postcards"
+  },
+  "pitch": "A text toy about nocturnal bakery delivery riders, built around a haiku forge, except a rival keeps copying your homework.",
+  "seed": "2026-12-19",
+  "title": "The Nocturnal Bakery Delivery Riders Haiku Forge",
+  "twist": "a rival keeps copying your homework"
+}
