@@ -1,7 +1,18 @@
 {
   "generated_from": "prototypes/",
-  "count": 12,
+  "count": 13,
   "prototypes": [
+    {
+      "id": "madame-orbit-s-kaleidoscope-spinner-79484db0",
+      "title": "Madame Orbit's Kaleidoscope Spinner",
+      "pitch": "A visual toy about abandoned arcade archaeologists, built around a kaleidoscope spinner, except the map redraws itself when unobserved.",
+      "family": "visual-toy",
+      "domain": "abandoned arcade archaeologists",
+      "mechanic": "kaleidoscope spinner",
+      "twist": "the map redraws itself when unobserved",
+      "hatched": "2026-12-20",
+      "path": "madame-orbit-s-kaleidoscope-spinner-79484db0/"
+    },
     {
       "id": "the-nocturnal-bakery-delivery-riders-haiku-forge-cef87b81",
       "title": "The Nocturnal Bakery Delivery Riders Haiku Forge",

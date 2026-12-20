@@ -1,0 +1,32 @@
+{
+  "domain": "abandoned arcade archaeologists",
+  "family": "visual-toy",
+  "hatched": "2026-12-20",
+  "id": "madame-orbit-s-kaleidoscope-spinner-79484db0",
+  "mechanic": "kaleidoscope spinner",
+  "palette": [
+    "#221133",
+    "#33194d",
+    "#f472b6",
+    "#facc15",
+    "#f5eefc"
+  ],
+  "params": {
+    "entity_count": 7,
+    "gravity": 1.92,
+    "grid_size": 10,
+    "hero": "Madame Orbit",
+    "particle_count": 61,
+    "rng_seed": 426111713,
+    "row_count": 17,
+    "speed": 1,
+    "target_score": 20,
+    "tempo": 126,
+    "threshold": 35,
+    "unit": "acorns"
+  },
+  "pitch": "A visual toy about abandoned arcade archaeologists, built around a kaleidoscope spinner, except the map redraws itself when unobserved.",
+  "seed": "2026-12-20",
+  "title": "Madame Orbit's Kaleidoscope Spinner",
+  "twist": "the map redraws itself when unobserved"
+}
