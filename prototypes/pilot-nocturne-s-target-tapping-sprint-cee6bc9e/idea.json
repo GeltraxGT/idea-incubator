@@ -1,0 +1,32 @@
+{
+  "domain": "sky-whale migration trackers",
+  "family": "mini-game",
+  "hatched": "2026-12-21",
+  "id": "pilot-nocturne-s-target-tapping-sprint-cee6bc9e",
+  "mechanic": "target-tapping sprint",
+  "palette": [
+    "#2a0a2e",
+    "#3f1245",
+    "#e879f9",
+    "#22d3ee",
+    "#fdf4ff"
+  ],
+  "params": {
+    "entity_count": 14,
+    "gravity": 1.77,
+    "grid_size": 8,
+    "hero": "Pilot Nocturne",
+    "particle_count": 179,
+    "rng_seed": 191604761,
+    "row_count": 15,
+    "speed": 5,
+    "target_score": 15,
+    "tempo": 149,
+    "threshold": 66,
+    "unit": "fireflies"
+  },
+  "pitch": "A mini game about sky-whale migration trackers, built around a target-tapping sprint, except the floor plan is drawn by a toddler.",
+  "seed": "2026-12-21",
+  "title": "Pilot Nocturne's Target-Tapping Sprint",
+  "twist": "the floor plan is drawn by a toddler"
+}

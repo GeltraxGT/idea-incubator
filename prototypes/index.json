@@ -1,7 +1,18 @@
 {
   "generated_from": "prototypes/",
-  "count": 13,
+  "count": 14,
   "prototypes": [
+    {
+      "id": "pilot-nocturne-s-target-tapping-sprint-cee6bc9e",
+      "title": "Pilot Nocturne's Target-Tapping Sprint",
+      "pitch": "A mini game about sky-whale migration trackers, built around a target-tapping sprint, except the floor plan is drawn by a toddler.",
+      "family": "mini-game",
+      "domain": "sky-whale migration trackers",
+      "mechanic": "target-tapping sprint",
+      "twist": "the floor plan is drawn by a toddler",
+      "hatched": "2026-12-21",
+      "path": "pilot-nocturne-s-target-tapping-sprint-cee6bc9e/"
+    },
     {
       "id": "madame-orbit-s-kaleidoscope-spinner-79484db0",
       "title": "Madame Orbit's Kaleidoscope Spinner",
