@@ -1,0 +1,32 @@
+{
+  "domain": "sky-whale migration trackers",
+  "family": "mini-game",
+  "hatched": "2026-12-22",
+  "id": "the-sky-whale-migration-trackers-timed-treasure-1b158906",
+  "mechanic": "timed treasure hunt",
+  "palette": [
+    "#fff1e6",
+    "#ffffff",
+    "#e4572e",
+    "#177e89",
+    "#33231c"
+  ],
+  "params": {
+    "entity_count": 11,
+    "gravity": 1.08,
+    "grid_size": 10,
+    "hero": "Inspector Fern",
+    "particle_count": 82,
+    "rng_seed": 2024019273,
+    "row_count": 16,
+    "speed": 4,
+    "target_score": 12,
+    "tempo": 64,
+    "threshold": 28,
+    "unit": "marbles"
+  },
+  "pitch": "A mini game about sky-whale migration trackers, built around a timed treasure hunt, except the narrator keeps spoiling the ending.",
+  "seed": "2026-12-22",
+  "title": "The Sky-Whale Migration Trackers Timed Treasure Hunt",
+  "twist": "the narrator keeps spoiling the ending"
+}

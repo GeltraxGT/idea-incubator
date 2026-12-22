@@ -1,7 +1,18 @@
 {
   "generated_from": "prototypes/",
-  "count": 14,
+  "count": 15,
   "prototypes": [
+    {
+      "id": "the-sky-whale-migration-trackers-timed-treasure-1b158906",
+      "title": "The Sky-Whale Migration Trackers Timed Treasure Hunt",
+      "pitch": "A mini game about sky-whale migration trackers, built around a timed treasure hunt, except the narrator keeps spoiling the ending.",
+      "family": "mini-game",
+      "domain": "sky-whale migration trackers",
+      "mechanic": "timed treasure hunt",
+      "twist": "the narrator keeps spoiling the ending",
+      "hatched": "2026-12-22",
+      "path": "the-sky-whale-migration-trackers-timed-treasure-1b158906/"
+    },
     {
       "id": "pilot-nocturne-s-target-tapping-sprint-cee6bc9e",
       "title": "Pilot Nocturne's Target-Tapping Sprint",
