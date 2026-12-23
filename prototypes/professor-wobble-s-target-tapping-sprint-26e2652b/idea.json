@@ -1,0 +1,32 @@
+{
+  "domain": "clockwork circus performers",
+  "family": "mini-game",
+  "hatched": "2026-12-23",
+  "id": "professor-wobble-s-target-tapping-sprint-26e2652b",
+  "mechanic": "target-tapping sprint",
+  "palette": [
+    "#10101e",
+    "#1c1c33",
+    "#38bdf8",
+    "#fb7185",
+    "#eef2ff"
+  ],
+  "params": {
+    "entity_count": 8,
+    "gravity": 1.4,
+    "grid_size": 12,
+    "hero": "Professor Wobble",
+    "particle_count": 117,
+    "rng_seed": 363804584,
+    "row_count": 10,
+    "speed": 2,
+    "target_score": 15,
+    "tempo": 155,
+    "threshold": 53,
+    "unit": "bananas"
+  },
+  "pitch": "A mini game about clockwork circus performers, built around a target-tapping sprint, except nothing works on Tuesdays.",
+  "seed": "2026-12-23",
+  "title": "Professor Wobble's Target-Tapping Sprint",
+  "twist": "nothing works on Tuesdays"
+}

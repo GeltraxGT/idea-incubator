@@ -1,7 +1,18 @@
 {
   "generated_from": "prototypes/",
-  "count": 15,
+  "count": 16,
   "prototypes": [
+    {
+      "id": "professor-wobble-s-target-tapping-sprint-26e2652b",
+      "title": "Professor Wobble's Target-Tapping Sprint",
+      "pitch": "A mini game about clockwork circus performers, built around a target-tapping sprint, except nothing works on Tuesdays.",
+      "family": "mini-game",
+      "domain": "clockwork circus performers",
+      "mechanic": "target-tapping sprint",
+      "twist": "nothing works on Tuesdays",
+      "hatched": "2026-12-23",
+      "path": "professor-wobble-s-target-tapping-sprint-26e2652b/"
+    },
     {
       "id": "the-sky-whale-migration-trackers-timed-treasure-1b158906",
       "title": "The Sky-Whale Migration Trackers Timed Treasure Hunt",
