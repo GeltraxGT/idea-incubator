@@ -1,7 +1,18 @@
 {
   "generated_from": "prototypes/",
-  "count": 16,
+  "count": 17,
   "prototypes": [
+    {
+      "id": "the-retired-lighthouse-keepers-score-chase-f02c3d16",
+      "title": "The Retired Lighthouse Keepers Score-Chase Gauntlet",
+      "pitch": "A mini game about retired lighthouse keepers, built around a score-chase gauntlet, except every object remembers its previous owner.",
+      "family": "mini-game",
+      "domain": "retired lighthouse keepers",
+      "mechanic": "score-chase gauntlet",
+      "twist": "every object remembers its previous owner",
+      "hatched": "2026-12-24",
+      "path": "the-retired-lighthouse-keepers-score-chase-f02c3d16/"
+    },
     {
       "id": "professor-wobble-s-target-tapping-sprint-26e2652b",
       "title": "Professor Wobble's Target-Tapping Sprint",

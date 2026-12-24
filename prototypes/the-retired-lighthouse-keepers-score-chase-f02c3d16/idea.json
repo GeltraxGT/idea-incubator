@@ -1,0 +1,32 @@
+{
+  "domain": "retired lighthouse keepers",
+  "family": "mini-game",
+  "hatched": "2026-12-24",
+  "id": "the-retired-lighthouse-keepers-score-chase-f02c3d16",
+  "mechanic": "score-chase gauntlet",
+  "palette": [
+    "#f3e5cf",
+    "#fff8ea",
+    "#c2410c",
+    "#0369a1",
+    "#3a2a1a"
+  ],
+  "params": {
+    "entity_count": 10,
+    "gravity": 1.59,
+    "grid_size": 12,
+    "hero": "Sergeant Sprocket",
+    "particle_count": 217,
+    "rng_seed": 1245709262,
+    "row_count": 12,
+    "speed": 5,
+    "target_score": 20,
+    "tempo": 109,
+    "threshold": 33,
+    "unit": "marbles"
+  },
+  "pitch": "A mini game about retired lighthouse keepers, built around a score-chase gauntlet, except every object remembers its previous owner.",
+  "seed": "2026-12-24",
+  "title": "The Retired Lighthouse Keepers Score-Chase Gauntlet",
+  "twist": "every object remembers its previous owner"
+}
