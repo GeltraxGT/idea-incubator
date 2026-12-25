@@ -1,0 +1,32 @@
+{
+  "domain": "interdimensional customs officers",
+  "family": "text-toy",
+  "hatched": "2026-12-25",
+  "id": "headline-generator-of-the-interdimensional-cdb5fa47",
+  "mechanic": "headline generator",
+  "palette": [
+    "#221133",
+    "#33194d",
+    "#f472b6",
+    "#facc15",
+    "#f5eefc"
+  ],
+  "params": {
+    "entity_count": 13,
+    "gravity": 1.82,
+    "grid_size": 12,
+    "hero": "Pilot Nocturne",
+    "particle_count": 64,
+    "rng_seed": 140403420,
+    "row_count": 18,
+    "speed": 5,
+    "target_score": 20,
+    "tempo": 101,
+    "threshold": 60,
+    "unit": "paperclips"
+  },
+  "pitch": "A text toy about interdimensional customs officers, built around a headline generator, except objects get heavier when complimented.",
+  "seed": "2026-12-25",
+  "title": "Headline Generator of the Interdimensional Customs Officers",
+  "twist": "objects get heavier when complimented"
+}

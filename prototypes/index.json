@@ -1,7 +1,18 @@
 {
   "generated_from": "prototypes/",
-  "count": 17,
+  "count": 18,
   "prototypes": [
+    {
+      "id": "headline-generator-of-the-interdimensional-cdb5fa47",
+      "title": "Headline Generator of the Interdimensional Customs Officers",
+      "pitch": "A text toy about interdimensional customs officers, built around a headline generator, except objects get heavier when complimented.",
+      "family": "text-toy",
+      "domain": "interdimensional customs officers",
+      "mechanic": "headline generator",
+      "twist": "objects get heavier when complimented",
+      "hatched": "2026-12-25",
+      "path": "headline-generator-of-the-interdimensional-cdb5fa47/"
+    },
     {
       "id": "the-retired-lighthouse-keepers-score-chase-f02c3d16",
       "title": "The Retired Lighthouse Keepers Score-Chase Gauntlet",
