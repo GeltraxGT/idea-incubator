@@ -1,0 +1,32 @@
+{
+  "domain": "nocturnal bakery delivery riders",
+  "family": "data-tool",
+  "hatched": "2026-12-26",
+  "id": "admiral-puddle-s-leaderboard-analytics-board-69c41467",
+  "mechanic": "leaderboard analytics board",
+  "palette": [
+    "#2b1215",
+    "#421d22",
+    "#fb7185",
+    "#fbbf24",
+    "#fff1f2"
+  ],
+  "params": {
+    "entity_count": 11,
+    "gravity": 0.72,
+    "grid_size": 8,
+    "hero": "Admiral Puddle",
+    "particle_count": 174,
+    "rng_seed": 2067017730,
+    "row_count": 10,
+    "speed": 1,
+    "target_score": 10,
+    "tempo": 130,
+    "threshold": 30,
+    "unit": "starlight"
+  },
+  "pitch": "A data tool about nocturnal bakery delivery riders, built around a leaderboard analytics board, except the floor is made of jelly.",
+  "seed": "2026-12-26",
+  "title": "Admiral Puddle's Leaderboard Analytics Board",
+  "twist": "the floor is made of jelly"
+}

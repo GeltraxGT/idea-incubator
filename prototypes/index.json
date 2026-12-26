@@ -1,7 +1,18 @@
 {
   "generated_from": "prototypes/",
-  "count": 18,
+  "count": 19,
   "prototypes": [
+    {
+      "id": "admiral-puddle-s-leaderboard-analytics-board-69c41467",
+      "title": "Admiral Puddle's Leaderboard Analytics Board",
+      "pitch": "A data tool about nocturnal bakery delivery riders, built around a leaderboard analytics board, except the floor is made of jelly.",
+      "family": "data-tool",
+      "domain": "nocturnal bakery delivery riders",
+      "mechanic": "leaderboard analytics board",
+      "twist": "the floor is made of jelly",
+      "hatched": "2026-12-26",
+      "path": "admiral-puddle-s-leaderboard-analytics-board-69c41467/"
+    },
     {
       "id": "headline-generator-of-the-interdimensional-cdb5fa47",
       "title": "Headline Generator of the Interdimensional Customs Officers",
