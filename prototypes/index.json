@@ -1,7 +1,18 @@
 {
   "generated_from": "prototypes/",
-  "count": 19,
+  "count": 20,
   "prototypes": [
+    {
+      "id": "weather-pattern-dashboard-of-the-clockwork-35aa8710",
+      "title": "Weather-Pattern Dashboard of the Clockwork Circus Performers",
+      "pitch": "A data tool about clockwork circus performers, built around a weather-pattern dashboard, except a mysterious benefactor pays in riddles.",
+      "family": "data-tool",
+      "domain": "clockwork circus performers",
+      "mechanic": "weather-pattern dashboard",
+      "twist": "a mysterious benefactor pays in riddles",
+      "hatched": "2026-12-27",
+      "path": "weather-pattern-dashboard-of-the-clockwork-35aa8710/"
+    },
     {
       "id": "admiral-puddle-s-leaderboard-analytics-board-69c41467",
       "title": "Admiral Puddle's Leaderboard Analytics Board",

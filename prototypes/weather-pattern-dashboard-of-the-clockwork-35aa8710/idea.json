@@ -1,0 +1,32 @@
+{
+  "domain": "clockwork circus performers",
+  "family": "data-tool",
+  "hatched": "2026-12-27",
+  "id": "weather-pattern-dashboard-of-the-clockwork-35aa8710",
+  "mechanic": "weather-pattern dashboard",
+  "palette": [
+    "#f3e5cf",
+    "#fff8ea",
+    "#c2410c",
+    "#0369a1",
+    "#3a2a1a"
+  ],
+  "params": {
+    "entity_count": 13,
+    "gravity": 1.61,
+    "grid_size": 8,
+    "hero": "Pilot Nocturne",
+    "particle_count": 164,
+    "rng_seed": 1411039148,
+    "row_count": 15,
+    "speed": 4,
+    "target_score": 10,
+    "tempo": 90,
+    "threshold": 48,
+    "unit": "postcards"
+  },
+  "pitch": "A data tool about clockwork circus performers, built around a weather-pattern dashboard, except a mysterious benefactor pays in riddles.",
+  "seed": "2026-12-27",
+  "title": "Weather-Pattern Dashboard of the Clockwork Circus Performers",
+  "twist": "a mysterious benefactor pays in riddles"
+}
