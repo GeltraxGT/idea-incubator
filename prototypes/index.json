@@ -1,7 +1,18 @@
 {
   "generated_from": "prototypes/",
-  "count": 20,
+  "count": 21,
   "prototypes": [
+    {
+      "id": "flow-field-painting-of-the-competitive-cloud-949581c6",
+      "title": "Flow-Field Painting of the Competitive Cloud Watching",
+      "pitch": "A visual toy about competitive cloud watching, built around a flow-field painting, except the floor is made of jelly.",
+      "family": "visual-toy",
+      "domain": "competitive cloud watching",
+      "mechanic": "flow-field painting",
+      "twist": "the floor is made of jelly",
+      "hatched": "2026-12-28",
+      "path": "flow-field-painting-of-the-competitive-cloud-949581c6/"
+    },
     {
       "id": "weather-pattern-dashboard-of-the-clockwork-35aa8710",
       "title": "Weather-Pattern Dashboard of the Clockwork Circus Performers",

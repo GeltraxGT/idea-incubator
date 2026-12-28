@@ -1,0 +1,32 @@
+{
+  "domain": "competitive cloud watching",
+  "family": "visual-toy",
+  "hatched": "2026-12-28",
+  "id": "flow-field-painting-of-the-competitive-cloud-949581c6",
+  "mechanic": "flow-field painting",
+  "palette": [
+    "#2b1215",
+    "#421d22",
+    "#fb7185",
+    "#fbbf24",
+    "#fff1f2"
+  ],
+  "params": {
+    "entity_count": 11,
+    "gravity": 0.57,
+    "grid_size": 10,
+    "hero": "Sergeant Sprocket",
+    "particle_count": 125,
+    "rng_seed": 961751178,
+    "row_count": 17,
+    "speed": 2,
+    "target_score": 15,
+    "tempo": 97,
+    "threshold": 51,
+    "unit": "moonbeams"
+  },
+  "pitch": "A visual toy about competitive cloud watching, built around a flow-field painting, except the floor is made of jelly.",
+  "seed": "2026-12-28",
+  "title": "Flow-Field Painting of the Competitive Cloud Watching",
+  "twist": "the floor is made of jelly"
+}
