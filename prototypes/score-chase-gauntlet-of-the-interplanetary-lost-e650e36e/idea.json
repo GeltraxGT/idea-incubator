@@ -1,0 +1,32 @@
+{
+  "domain": "interplanetary lost-and-found offices",
+  "family": "mini-game",
+  "hatched": "2026-12-29",
+  "id": "score-chase-gauntlet-of-the-interplanetary-lost-e650e36e",
+  "mechanic": "score-chase gauntlet",
+  "palette": [
+    "#2a0a2e",
+    "#3f1245",
+    "#e879f9",
+    "#22d3ee",
+    "#fdf4ff"
+  ],
+  "params": {
+    "entity_count": 12,
+    "gravity": 0.82,
+    "grid_size": 10,
+    "hero": "Agent Marigold",
+    "particle_count": 174,
+    "rng_seed": 873765217,
+    "row_count": 12,
+    "speed": 4,
+    "target_score": 20,
+    "tempo": 122,
+    "threshold": 49,
+    "unit": "marbles"
+  },
+  "pitch": "A mini game about interplanetary lost-and-found offices, built around a score-chase gauntlet, except the narrator keeps spoiling the ending.",
+  "seed": "2026-12-29",
+  "title": "Score-Chase Gauntlet of the Interplanetary Lost-and-Found Offices",
+  "twist": "the narrator keeps spoiling the ending"
+}

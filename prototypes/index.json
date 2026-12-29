@@ -1,7 +1,18 @@
 {
   "generated_from": "prototypes/",
-  "count": 21,
+  "count": 22,
   "prototypes": [
+    {
+      "id": "score-chase-gauntlet-of-the-interplanetary-lost-e650e36e",
+      "title": "Score-Chase Gauntlet of the Interplanetary Lost-and-Found Offices",
+      "pitch": "A mini game about interplanetary lost-and-found offices, built around a score-chase gauntlet, except the narrator keeps spoiling the ending.",
+      "family": "mini-game",
+      "domain": "interplanetary lost-and-found offices",
+      "mechanic": "score-chase gauntlet",
+      "twist": "the narrator keeps spoiling the ending",
+      "hatched": "2026-12-29",
+      "path": "score-chase-gauntlet-of-the-interplanetary-lost-e650e36e/"
+    },
     {
       "id": "flow-field-painting-of-the-competitive-cloud-949581c6",
       "title": "Flow-Field Painting of the Competitive Cloud Watching",
