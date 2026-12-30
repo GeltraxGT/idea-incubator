@@ -1,7 +1,18 @@
 {
   "generated_from": "prototypes/",
-  "count": 22,
+  "count": 23,
   "prototypes": [
+    {
+      "id": "madame-orbit-s-timed-treasure-hunt-fbfcb435",
+      "title": "Madame Orbit's Timed Treasure Hunt",
+      "pitch": "A mini game about Martian greenhouse gardeners, built around a timed treasure hunt, except the sun rises twice on weekends.",
+      "family": "mini-game",
+      "domain": "Martian greenhouse gardeners",
+      "mechanic": "timed treasure hunt",
+      "twist": "the sun rises twice on weekends",
+      "hatched": "2026-12-30",
+      "path": "madame-orbit-s-timed-treasure-hunt-fbfcb435/"
+    },
     {
       "id": "score-chase-gauntlet-of-the-interplanetary-lost-e650e36e",
       "title": "Score-Chase Gauntlet of the Interplanetary Lost-and-Found Offices",
