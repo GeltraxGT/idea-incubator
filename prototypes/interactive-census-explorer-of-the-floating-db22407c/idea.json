@@ -1,0 +1,32 @@
+{
+  "domain": "floating island post offices",
+  "family": "data-tool",
+  "hatched": "2026-12-31",
+  "id": "interactive-census-explorer-of-the-floating-db22407c",
+  "mechanic": "interactive census explorer",
+  "palette": [
+    "#161a1d",
+    "#22282d",
+    "#a3e635",
+    "#38bdf8",
+    "#f2f5f7"
+  ],
+  "params": {
+    "entity_count": 8,
+    "gravity": 1.08,
+    "grid_size": 16,
+    "hero": "Pilot Nocturne",
+    "particle_count": 104,
+    "rng_seed": 189654739,
+    "row_count": 15,
+    "speed": 2,
+    "target_score": 15,
+    "tempo": 97,
+    "threshold": 37,
+    "unit": "bubbles"
+  },
+  "pitch": "A data tool about floating island post offices, built around an interactive census explorer, except the floor plan is drawn by a toddler.",
+  "seed": "2026-12-31",
+  "title": "Interactive Census Explorer of the Floating Island Post Offices",
+  "twist": "the floor plan is drawn by a toddler"
+}
