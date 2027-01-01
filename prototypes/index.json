@@ -1,7 +1,18 @@
 {
   "generated_from": "prototypes/",
-  "count": 24,
+  "count": 25,
   "prototypes": [
+    {
+      "id": "aurora-wave-synthesizer-of-the-underwater-chess-56bb7ffb",
+      "title": "Aurora Wave Synthesizer of the Underwater Chess Clubs",
+      "pitch": "A visual toy about underwater chess clubs, built around an aurora wave synthesizer, except a tiny orchestra follows you around.",
+      "family": "visual-toy",
+      "domain": "underwater chess clubs",
+      "mechanic": "aurora wave synthesizer",
+      "twist": "a tiny orchestra follows you around",
+      "hatched": "2027-01-01",
+      "path": "aurora-wave-synthesizer-of-the-underwater-chess-56bb7ffb/"
+    },
     {
       "id": "interactive-census-explorer-of-the-floating-db22407c",
       "title": "Interactive Census Explorer of the Floating Island Post Offices",

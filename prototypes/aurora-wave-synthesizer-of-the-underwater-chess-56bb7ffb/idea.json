@@ -1,0 +1,32 @@
+{
+  "domain": "underwater chess clubs",
+  "family": "visual-toy",
+  "hatched": "2027-01-01",
+  "id": "aurora-wave-synthesizer-of-the-underwater-chess-56bb7ffb",
+  "mechanic": "aurora wave synthesizer",
+  "palette": [
+    "#10101e",
+    "#1c1c33",
+    "#38bdf8",
+    "#fb7185",
+    "#eef2ff"
+  ],
+  "params": {
+    "entity_count": 11,
+    "gravity": 1.87,
+    "grid_size": 12,
+    "hero": "Pilot Nocturne",
+    "particle_count": 143,
+    "rng_seed": 1007490542,
+    "row_count": 17,
+    "speed": 1,
+    "target_score": 20,
+    "tempo": 157,
+    "threshold": 60,
+    "unit": "marbles"
+  },
+  "pitch": "A visual toy about underwater chess clubs, built around an aurora wave synthesizer, except a tiny orchestra follows you around.",
+  "seed": "2027-01-01",
+  "title": "Aurora Wave Synthesizer of the Underwater Chess Clubs",
+  "twist": "a tiny orchestra follows you around"
+}
