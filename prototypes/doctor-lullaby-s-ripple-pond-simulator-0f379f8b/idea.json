@@ -1,0 +1,32 @@
+{
+  "domain": "abandoned arcade archaeologists",
+  "family": "visual-toy",
+  "hatched": "2027-01-02",
+  "id": "doctor-lullaby-s-ripple-pond-simulator-0f379f8b",
+  "mechanic": "ripple pond simulator",
+  "palette": [
+    "#161a1d",
+    "#22282d",
+    "#a3e635",
+    "#38bdf8",
+    "#f2f5f7"
+  ],
+  "params": {
+    "entity_count": 7,
+    "gravity": 1.02,
+    "grid_size": 10,
+    "hero": "Doctor Lullaby",
+    "particle_count": 176,
+    "rng_seed": 1695533982,
+    "row_count": 11,
+    "speed": 4,
+    "target_score": 20,
+    "tempo": 157,
+    "threshold": 59,
+    "unit": "bubbles"
+  },
+  "pitch": "A visual toy about abandoned arcade archaeologists, built around a ripple pond simulator, except everything is slightly too large for its container.",
+  "seed": "2027-01-02",
+  "title": "Doctor Lullaby's Ripple Pond Simulator",
+  "twist": "everything is slightly too large for its container"
+}

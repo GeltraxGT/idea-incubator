@@ -1,7 +1,18 @@
 {
   "generated_from": "prototypes/",
-  "count": 25,
+  "count": 26,
   "prototypes": [
+    {
+      "id": "doctor-lullaby-s-ripple-pond-simulator-0f379f8b",
+      "title": "Doctor Lullaby's Ripple Pond Simulator",
+      "pitch": "A visual toy about abandoned arcade archaeologists, built around a ripple pond simulator, except everything is slightly too large for its container.",
+      "family": "visual-toy",
+      "domain": "abandoned arcade archaeologists",
+      "mechanic": "ripple pond simulator",
+      "twist": "everything is slightly too large for its container",
+      "hatched": "2027-01-02",
+      "path": "doctor-lullaby-s-ripple-pond-simulator-0f379f8b/"
+    },
     {
       "id": "aurora-wave-synthesizer-of-the-underwater-chess-56bb7ffb",
       "title": "Aurora Wave Synthesizer of the Underwater Chess Clubs",
